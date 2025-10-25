@@ -1,0 +1,39 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_build/
+generated_plugin_registrant.dart
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# iOS
+Pods/
+Podfile.lock
+Runner.xcworkspace/
+DerivedData/
+
+# Android
+.gradle/
+local.properties
+*.log
+
+# Web
+web/manifest.json
+web/icons/
+
+# Misc
+*.swp
+*.swo
